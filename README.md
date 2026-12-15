@@ -1,4 +1,5 @@
 # BeautyConnect
+<<<<<<< HEAD
 1. Project Title
 BeautyConnect – Hyperlocal Beauty & Personal Care Service Finder and Booking Platform
 2. Abstract
@@ -38,3 +39,6 @@ The primary objectives of BeautyConnect are:
 
 TEMP
 
+=======
+TEMP
+>>>>>>> 7a0eeee (README CHANGE -Y)
