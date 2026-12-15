@@ -1,6 +1,4 @@
 # BeautyConnect
-<<<<<<< HEAD
-=======
 1. Project Title
 BeautyConnect – Hyperlocal Beauty & Personal Care Service Finder and Booking Platform
 2. Abstract
@@ -36,3 +34,4 @@ The primary objectives of BeautyConnect are:
 11. To implement secure authentication and role-based access control.
 12.temp
 (add 12)
+
