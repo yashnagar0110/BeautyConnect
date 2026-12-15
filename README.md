@@ -32,3 +32,9 @@ The primary objectives of BeautyConnect are:
 9. To integrate Razorpay for secure online appointment payments.
 10. To provide service providers with tools to manage their profiles, services, staff, and bookings.
 11. To implement secure authentication and role-based access control.
+12.temp
+(add 12)
+
+
+TEMP
+
