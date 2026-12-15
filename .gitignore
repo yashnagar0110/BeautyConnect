@@ -1,2 +1,5 @@
 .DS_Store
+HEAD
 .DS_Store
+
+f6bf0b2 (Stop tracking .DS_Store and add to .gitignore)
