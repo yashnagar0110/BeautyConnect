@@ -1,4 +1,4 @@
-package com.beautyconnect.model;
+package com.beautyconnect.entities;
 
 public class Payment {
 

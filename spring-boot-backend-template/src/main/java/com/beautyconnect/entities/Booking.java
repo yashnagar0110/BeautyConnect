@@ -1,6 +1,6 @@
-package com.beautyconnect.model;
+package com.beautyconnect.entities;
 
-import com.beautyconnect.model.BookingStatus;
+import com.beautyconnect.entities.BookingStatus;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -34,7 +34,7 @@ public class Booking {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "service_id", nullable = false)
-    private SalonService service;
+    private Service service;
 
     @Column(name = "appointment_time", nullable = false)
     private LocalDateTime appointmentTime;
