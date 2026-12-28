@@ -1,6 +1,6 @@
 package com.beautyconnect.entities;
 
-import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 import org.hibernate.annotations.CreationTimestamp;
 
@@ -14,6 +14,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import lombok.NonNull;
 import lombok.Setter;
 import lombok.ToString;
@@ -24,7 +25,7 @@ import lombok.ToString;
 @Setter
 @ToString
 @AllArgsConstructor
-
+@NoArgsConstructor
 
 
 public class User {
@@ -53,6 +54,6 @@ public class User {
 	
 	@CreationTimestamp
 	@Column(name = "created_on")
-	private LocalDate createdOn;
+	private LocalDateTime createdOn;
 	
 }
