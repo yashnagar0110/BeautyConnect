@@ -13,17 +13,17 @@ import java.util.List;
 import java.util.Optional;
 
 @Repository
-public interface SalonRepository extends JpaRepository<Salon, Integer> {
+public interface SalonRepository extends JpaRepository<Salon, Long> {
 
     // 1. Provider salon lookup (enforces 1 : 0..1 relationship with User)
-    Optional<Salon> findByProviderId(Integer providerId);
+    Optional<Salon> findByProviderId(Long providerId);
 
-    boolean existsByProviderId(Integer providerId);
+    boolean existsByProviderId(Long providerId);
 
     // 2. Row-level lock inside @Transactional booking creation to prevent double booking (FR-10)
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT s FROM Salon s WHERE s.id = :salonId")
-    Optional<Salon> findByIdForUpdate(@Param("salonId") Integer salonId);
+    Optional<Salon> findByIdForUpdate(@Param("salonId") Long salonId);
 
     // 3. Nearby salon discovery using MySQL Haversine formula (Google Maps, FR-05)
     @Query(value = """
